@@ -1,4 +1,4 @@
-# Olá, eu sou o sfsavio 👋
+# Olá, eu sou o Savio Fontana
 
 Desenvolvedor web, construindo produtos com Astro, TypeScript e PostgreSQL. Atualmente estudando Java e fazendo o CS50.
 
