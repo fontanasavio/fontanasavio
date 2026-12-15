@@ -38,6 +38,6 @@ Desenvolvedor web, construindo produtos com Astro, TypeScript e PostgreSQL. Atua
 
 ## 📊 Estatísticas
 
-![Estatísticas do GitHub](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sfsavio&theme=transparent)
-![Sequência de contribuições](https://streak-stats.demolab.com?user=sfsavio&theme=transparent&hide_border=true)
-![Linguagens mais usadas](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sfsavio&theme=transparent)
+![Estatísticas do GitHub](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=fontanasavio&theme=transparent)
+![Sequência de contribuições](https://streak-stats.demolab.com?user=fontanasavio&theme=transparent&hide_border=true)
+![Linguagens mais usadas](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=fontanasavio&theme=transparent)
